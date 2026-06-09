@@ -1,5 +1,5 @@
 ---
-title: Home   # Install and License MAXQDA
+title: Install and License MAXQDA
 layout: page  # Layout type, usually 'page' for standard pages.
 nav_order: 1  # Order in the navigation menu.
 description:  # This tutorial is for installing and licensing MAXQDA on Windows and MacOS computers. 
